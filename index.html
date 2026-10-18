@@ -18,11 +18,12 @@
         <ul class="nav-links">
             <li><a href="#accueil">Accueil</a></li>
             
-            <li class="menu-header">ESPACE ÉLÈVES</li>
-            <li><a href="#terminale">Terminale (Spécialité)</a></li>
-            <li><a href="#cinquiem">Cinquieme</a></li>
+            <li class="menu-header">ESPACE COLLÈGE</li>
+            <li><a href="#quatrieme">Classes de 4ème</a></li>
+            <li><a href="#cinquieme">Classes de 5ème</a></li>
             
             <li class="menu-header">ESPACE PERSONNEL</li>
+            <li><a href="#superieur">Espace Supérieur (MP, PSI, Agreg)</a></li>
             <li><a href="#agregation">Agrégation (Plans & Dév.)</a></li>
             <li><a href="#cv">Curriculum Vitae</a></li>
             <li><a href="#projets">Projets</a></li>
@@ -41,46 +42,101 @@
             </div>
         </section>
 
-        <!-- SECTION TERMINALE -->
-        <section id="terminale">
-            <h2>Terminale Spécialité Mathématiques</h2>
+        <!-- SECTION 4EME -->
+        <section id="quatrieme">
+            <h2>Classes de 4ème</h2>
             
             <div class="block">
                 <h3>Informations générales</h3>
                 <ul class="doc-list">
-                    <li><a href="#">Progression annuelle 2026-2027</a></li>
+                    <li><a href="#">Progression annuelle 4ème (2026-2027)</a></li>
                     <li><a href="#">Modalités d'évaluation et de travail attendu</a></li>
                 </ul>
             </div>
 
             <div class="block">
-                <h3>Chapitre 1 : Combinatoire et dénombrement</h3>
+                <h3>Chapitre en cours</h3>
                 <ul class="doc-list">
+                    <!-- Insérer ici le contenu de la discussion COURS COLLÈGE -->
                     <li><a href="#">Polycopié de cours</a></li>
-                    <li><a href="#">Feuille d'exercices n°1</a></li>
-                    <li><a href="#">Corrigé des exercices d'entraînement</a></li>
-                </ul>
-            </div>
-
-            <div class="block">
-                <h3>Devoirs</h3>
-                <ul class="doc-list">
-                    <li><a href="#">Devoir Maison n°1 (Pour le 15 Septembre)</a></li>
+                    <li><a href="#">Feuille d'exercices</a></li>
                 </ul>
             </div>
         </section>
 
-        <!-- SECTION Cinquieme -->
+        <!-- SECTION 5EME -->
         <section id="cinquieme">
-            <h2>Seconde</h2>
+            <h2>Classes de 5ème</h2>
             
             <div class="block">
-                <h3>Chapitre 0 : </h3>
+                <h3>Informations générales</h3>
                 <ul class="doc-list">
-                    <li><a href="#">Cours complet</a></li>
-                    <li><a href="#">Fiche d'exercices : </a></li>
+                    <li><a href="#">Progression annuelle 5ème (2026-2027)</a></li>
                 </ul>
             </div>
+
+            <div class="block">
+                <h3>Chapitre en cours</h3>
+                <ul class="doc-list">
+                    <!-- Insérer ici le contenu de la discussion COURS COLLÈGE -->
+                    <li><a href="#">Cours complet</a></li>
+                    <li><a href="#">Fiche d'exercices</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SECTION SUPÉRIEUR (PROTÉGÉE) -->
+        <section id="superieur">
+            <h2>Enseignement Supérieur (MP, PSI, Agreg)</h2>
+            <!-- Le mot de passe pour débloquer cette section est : 2026 -->
+            
+            <div class="block" id="auth-container">
+                <p>Cet espace est protégé par un code d'accès.</p>
+                <div style="margin-top: 10px;">
+                    <input type="password" id="secret-code" placeholder="Entrez le code" style="padding: 5px; border-radius: 4px; border: 1px solid #ccc;">
+                    <button onclick="checkCode()" style="padding: 6px 12px; border-radius: 4px; border: none; background-color: #0366d6; color: white; cursor: pointer;">Valider</button>
+                </div>
+                <p id="error-msg" style="color: red; display: none; margin-top: 10px;">Code incorrect.</p>
+            </div>
+            
+            <div id="sup-content" style="display: none;">
+                <div class="block">
+                    <h3>Classes Préparatoires : MP</h3>
+                    <ul class="doc-list">
+                        <li><a href="#">Algèbre linéaire et bilinéaire</a></li>
+                        <li><a href="#">Réduction des endomorphismes et algèbre matricielle</a></li>
+                    </ul>
+                </div>
+                
+                <div class="block">
+                    <h3>Classes Préparatoires : PSI</h3>
+                    <ul class="doc-list">
+                        <li><a href="#">Algèbre linéaire</a></li>
+                        <li><a href="#">Diagonalisation simultanée</a></li>
+                    </ul>
+                </div>
+
+                <div class="block">
+                    <h3>Préparation Agrégation</h3>
+                    <ul class="doc-list">
+                        <li><a href="#">Ressources avancées</a></li>
+                        <li><a href="#">Développements spécifiques</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <script>
+                function checkCode() {
+                    const code = document.getElementById('secret-code').value;
+                    // Le code d'accès est défini ici (2026)
+                    if(code === '2026') {
+                        document.getElementById('auth-container').style.display = 'none';
+                        document.getElementById('sup-content').style.display = 'block';
+                    } else {
+                        document.getElementById('error-msg').style.display = 'block';
+                    }
+                }
+            </script>
         </section>
 
         <!-- SECTION AGRÉGATION -->
@@ -106,7 +162,6 @@
                         <li><a href="dossier/dev_1.pdf" target="_blank">Théorèmes de Sylow</a></li>
                         <li><a href="dossier/dev_2.pdf" target="_blank">Théorème d'inversion locale</a></li>
                         <li><a href="dossier/dev_3.pdf" target="_blank">Loi de réciprocité quadratique</a></li>
-                        <!-- Ajoute tes autres développements ici -->
                     </ul>
                 </details>
             </div>
@@ -128,6 +183,8 @@
             <div class="block">
                 <h3>Expériences</h3>
                 <ul class="doc-list">
+                    <li><strong>Professeur de mathématiques en collège</strong> (2026-2027) - <em>Enseignant stagiaire (Villiers-sur-Marne)</em></li>
+                    <li><strong>Professeur particulier pour classes préparatoires (MP, PSI)</strong> (Depuis 2026) - <em>Accompagnement en algèbre linéaire, réduction, diagonalisation simultanée</em></li>
                     <li><strong>Tuteur en mathématiques</strong> (Depuis 2023) - <em>Sorbonne Université</em> (Accompagnement d'étudiants de première année)</li>
                     <li><strong>Professeur particulier</strong> (Depuis 2021) - Soutien scolaire en mathématiques pour des lycéens</li>
                 </ul>
@@ -141,6 +198,7 @@
             </div>
         </section>
 
+        <!-- SECTION PROJETS -->
         <section id="projets">
             <h2>Projets & Informatique</h2>
             
@@ -148,15 +206,12 @@
                 <h3>Calcul Scientifique & Modélisation (Python)</h3>
                 <ul class="doc-list">
                     <li>
-    <li>
-    
-    <strong>Étude numérique d'une EDP par éléments finis (2025) :</strong> Implémentation de la méthode de Galerkin en Python (NumPy, SciPy) pour résoudre un problème aux limites.
-    <br>
-    <a href="projet_edp.ipynb" download style="color: #0366d6; font-size: 0.9em; font-weight: bold; text-decoration: none;">
-        📥 Télécharger le code Python (.ipynb)
-    </a>
-</li>
-</li>
+                        <strong>Étude numérique d'une EDP par éléments finis (2025) :</strong> Implémentation de la méthode de Galerkin en Python (NumPy, SciPy) pour résoudre un problème aux limites.
+                        <br>
+                        <a href="projet_edp.ipynb" download style="color: #0366d6; font-size: 0.9em; font-weight: bold; text-decoration: none;">
+                            📥 Télécharger le code Python (.ipynb)
+                        </a>
+                    </li>
                     <li><strong>Modèle de Lotka-Volterra (2022) :</strong> Résolution numérique d'un système dynamique différentiel et interprétation qualitative des résultats.</li>
                 </ul>
             </div>
@@ -171,3 +226,4 @@
 
 </body>
 </html>
+
