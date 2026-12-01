@@ -19,14 +19,14 @@
             <li><a href="#accueil">Accueil</a></li>
             
             <li class="menu-header">ESPACE COLLÈGE</li>
-            <li><a href="#quatrieme">Classes de 4ème</a></li>
-            <li><a href="#cinquieme">Classes de 5ème</a></li>
+            <li><a href="#college">Collège (5ème & 4ème)</a></li>
             
             <li class="menu-header">ESPACE PERSONNEL</li>
             <li><a href="#superieur">Espace Supérieur (MP, PSI, Agreg)</a></li>
             <li><a href="#agregation">Agrégation (Plans & Dév.)</a></li>
             <li><a href="#cv">Curriculum Vitae</a></li>
-            <li><a href="#projets">Projets</a></li>
+            <li><a href="#articles">Notes & Articles</a></li>
+            <li><a href="#projets">Projets & Informatique</a></li>
         </ul>
     </nav>
 
@@ -42,45 +42,14 @@
             </div>
         </section>
 
-        <!-- SECTION 4EME -->
-        <section id="quatrieme">
-            <h2>Classes de 4ème</h2>
-            
+        <!-- SECTION COLLÈGE (COMPACTE) -->
+        <section id="college">
+            <h2>Espace Collège</h2>
             <div class="block">
-                <h3>Informations générales</h3>
+                <p>Sélectionnez votre niveau pour accéder aux cours, exercices et archives par année scolaire :</p>
                 <ul class="doc-list">
-                    <li><a href="#">Progression annuelle 4ème (2026-2027)</a></li>
-                    <li><a href="#">Modalités d'évaluation et de travail attendu</a></li>
-                </ul>
-            </div>
-
-            <div class="block">
-                <h3>Chapitre en cours</h3>
-                <ul class="doc-list">
-                    <!-- Insérer ici le contenu de la discussion COURS COLLÈGE -->
-                    <li><a href="#">Polycopié de cours</a></li>
-                    <li><a href="#">Feuille d'exercices</a></li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- SECTION 5EME -->
-        <section id="cinquieme">
-            <h2>Classes de 5ème</h2>
-            
-            <div class="block">
-                <h3>Informations générales</h3>
-                <ul class="doc-list">
-                    <li><a href="#">Progression annuelle 5ème (2026-2027)</a></li>
-                </ul>
-            </div>
-
-            <div class="block">
-                <h3>Chapitre en cours</h3>
-                <ul class="doc-list">
-                    <!-- Insérer ici le contenu de la discussion COURS COLLÈGE -->
-                    <li><a href="#">Cours complet</a></li>
-                    <li><a href="#">Fiche d'exercices</a></li>
+                    <li><a href="5eme.html"><strong>Classes de 5ème</strong> — Accéder aux documents</a></li>
+                    <li><a href="4eme.html"><strong>Classes de 4ème</strong> — Accéder aux documents</a></li>
                 </ul>
             </div>
         </section>
@@ -88,7 +57,6 @@
         <!-- SECTION SUPÉRIEUR (PROTÉGÉE) -->
         <section id="superieur">
             <h2>Enseignement Supérieur (MP, PSI, Agreg)</h2>
-            <!-- Le mot de passe pour débloquer cette section est : 2026 -->
             
             <div class="block" id="auth-container">
                 <p>Cet espace est protégé par un code d'accès.</p>
@@ -101,26 +69,11 @@
             
             <div id="sup-content" style="display: none;">
                 <div class="block">
-                    <h3>Classes Préparatoires : MP</h3>
+                    <h3>Espaces dédiés</h3>
                     <ul class="doc-list">
-                        <li><a href="#">Algèbre linéaire et bilinéaire</a></li>
-                        <li><a href="#">Réduction des endomorphismes et algèbre matricielle</a></li>
-                    </ul>
-                </div>
-                
-                <div class="block">
-                    <h3>Classes Préparatoires : PSI</h3>
-                    <ul class="doc-list">
-                        <li><a href="#">Algèbre linéaire</a></li>
-                        <li><a href="#">Diagonalisation simultanée</a></li>
-                    </ul>
-                </div>
-
-                <div class="block">
-                    <h3>Préparation Agrégation</h3>
-                    <ul class="doc-list">
-                        <li><a href="#">Ressources avancées</a></li>
-                        <li><a href="#">Développements spécifiques</a></li>
+                        <li><a href="mp.html"><strong>Classes Préparatoires : MP</strong> — Accéder à la page dédiée</a></li>
+                        <li><a href="psi.html"><strong>Classes Préparatoires : PSI</strong> — Accéder à la page dédiée</a></li>
+                        <li><a href="#agregation"><strong>Préparation Agrégation</strong> — Voir la section ci-dessous</a></li>
                     </ul>
                 </div>
             </div>
@@ -128,8 +81,7 @@
             <script>
                 function checkCode() {
                     const code = document.getElementById('secret-code').value;
-                    // Le code d'accès est défini ici (2026)
-                    if(code === '2026') {
+                    if (code === '2026') {
                         document.getElementById('auth-container').style.display = 'none';
                         document.getElementById('sup-content').style.display = 'block';
                     } else {
@@ -147,7 +99,7 @@
             </div>
             
             <div class="block">
-                <h3>Plans de leçons</h3>
+                <h3>Plans de leçons & Bibliographie</h3>
                 <ul class="doc-list">
                     <li><a href="ilovepdf_merged2.pdf" target="_blank">Mes plans d'Algèbre</a></li>
                     <li><a href="ilovepdf_merged.pdf" target="_blank">Mes plans d'Analyse</a></li>
@@ -156,14 +108,10 @@
             </div>
 
             <div class="block">
-                <details>
-                    <summary><h3>Développements (Cliquez pour dérouler)</h3></summary>
-                    <ul class="doc-list" style="margin-top: 15px;">
-                        <li><a href="dossier/dev_1.pdf" target="_blank">Théorèmes de Sylow</a></li>
-                        <li><a href="dossier/dev_2.pdf" target="_blank">Théorème d'inversion locale</a></li>
-                        <li><a href="dossier/dev_3.pdf" target="_blank">Loi de réciprocité quadratique</a></li>
-                    </ul>
-                </details>
+                <h3>Développements</h3>
+                <ul class="doc-list">
+                    <li><a href="developpements.html"><strong>Accéder à la page complète des développements</strong></a></li>
+                </ul>
             </div>
         </section>
 
@@ -193,8 +141,16 @@
             <div class="block">
                 <p>Pour plus de détails concernant mes compétences (Python, LaTeX, etc.), vous pouvez consulter mon parcours complet :</p>
                 <ul class="doc-list">
-                    <li><a href="CV_Evan2.pdf">📥 Télécharger mon CV (PDF)</a></li>
+                    <li><a href="CV_Evan2.pdf" target="_blank">📥 Télécharger mon CV (PDF)</a></li>
                 </ul>
+            </div>
+        </section>
+
+        <!-- SECTION NOTES & ARTICLES (VIDE POUR L'INSTANT) -->
+        <section id="articles">
+            <h2>Notes & Articles</h2>
+            <div class="block">
+                <p><em>Section en construction — mes futures notes de lecture et articles mathématiques seront publiés ici.</em></p>
             </div>
         </section>
 
@@ -226,4 +182,3 @@
 
 </body>
 </html>
-
