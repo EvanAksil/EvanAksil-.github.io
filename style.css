@@ -150,3 +150,49 @@ body {
 .doc-list a:hover {
     text-decoration: underline;
 }
+
+
+/* ADAPTATION MOBILE ET TABLETTE */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        padding: 1.5rem 1rem;
+        box-sizing: border-box;
+    }
+
+    .profile .subtitle {
+        margin-bottom: 1rem;
+        padding-bottom: 0.75rem;
+    }
+
+    .menu-header {
+        margin-top: 1rem;
+    }
+
+    .nav-links li {
+        margin-bottom: 0.25rem;
+    }
+
+    .content {
+        margin-left: 0;
+        padding: 1.5rem 1rem;
+        box-sizing: border-box;
+    }
+
+    .content h2 {
+        font-size: 1.5rem;
+        margin-top: 2rem;
+    }
+
+    .block {
+        padding: 1.2rem;
+    }
+}
