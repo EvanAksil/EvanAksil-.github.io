@@ -12,8 +12,8 @@
 4) Comment gerer les différentes années scolzire ?
 4.5) Courbes elliptiques programme + faire papier + 03/12/26 alerte nsa decryptage courbe eliptique 
 5) injectivite Fourier , plusieurs methodes de calculs + app ( voir RMS)
-5.5) Polycopie d'option C ( pas juste le programme pfficiel mais tout ce qui m'a servi : lemme de Hankel , code correcteur , rang comme distance de code 
-     courbe elliptique etc
+5.5) Polycopie d'option C ( pas juste le programme pfficiel mais tout ce qui m'a servi : lemme de Hansel , code correcteur , rang comme distance de code 
+     courbe elliptique etc , FFT , complexité,...
 
 6) Notes sur mon apprentissage Theorie de Galois , rédaction d'un papier avec comme grande question : soit P comment determiner 
  efficacement Gal(P/K). Puis utilisation galois en crypto , uttilisation en maroquinerie (Mezard), extension cyclotomique , Ortiz + Perrin.
@@ -31,5 +31,4 @@ grp de galois de P ? , 5) Applications (de galois en entier) , 6)Théorie Galois
 
 12) Newton et ses forces : newton classique + variantes ( petit guide), Dunford + Decomp polaire (Algebrie/Analystan),
 inversion de matrice, option C jsplus mais petit cours de Serre, Analystan P222
-13) Hansel Lemme option C 
 14) Théorème de projection sur convexe fermé + tout ce qui en découle  juste projection sur fermé etccc
